@@ -21,6 +21,7 @@ def check(line: str) -> None:
     assert line.endswith("."), "entry must end with a full stop"
     assert line.count(".") == 1, "entry must be exactly one sentence"
     assert "!" not in line and "?" not in line, "one sentence only"
+    assert line == line.strip(), "no leading or trailing whitespace"
 
 
 def main() -> None:
